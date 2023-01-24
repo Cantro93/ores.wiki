@@ -15,3 +15,4 @@ Unknown. Test this project and leave informations about how it works in other en
 * vector
 * ctime
 * random
+* functional
