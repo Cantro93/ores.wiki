@@ -12,5 +12,3 @@ It is an object storing randomizing algorithm.
 Vector acting as a pool with elements.
 Pool is created when the ore is created;
 You can modify pool after creating an ore.
-
-For templates and code snippets, go [here]()
