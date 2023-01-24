@@ -1,7 +1,7 @@
 
 # Docs
 ## Loading library and creating required objects
-In order to use ores, you need to load the library, create the ore and then, create one or more [smelters](https://github.com/Cantro93/ores/wiki/Reference#smelter) - support objects.
+In order to use [ores](https://github.com/Cantro93/ores/wiki/Reference#ore), you need to load the library, create the ore and then, create one or more [smelters](https://github.com/Cantro93/ores/wiki/Reference#smelter) - support objects.
 ```cpp
 //all required libraries will load automatically
 #include "ore.h"
@@ -15,7 +15,7 @@ void PushToVector(vector<int>& container, int data)
 //create smelter - object which will allow for communication between ore and container, e. g. vector.
 ore<int>::smelter<vector<int>> example_smelter(example_ore, PushToVector);
 ```
-> **INFORMATION: the function sending items to the container must have syntax like this: **
+> ** INFORMATION: the function sending items to the container must have syntax like this: **
 ```cpp
 void name_here(container& cont_name, type el_name)
 {
@@ -59,7 +59,7 @@ example_smelter(32, true) >> vec;
 ## Randomizer Modification
 The library comes with a default randomization algorithm, however, it may happen that the programmer wants to use a different algorithm for randomization. This paragraph explains how to do this.
 
-First, you need a randomizer - in most cases it will probably be the function looking like this:
+First, you need a [randomizer](https://github.com/Cantro93/ores/wiki/Reference#randomizer) - in most cases it will probably be the function looking like this:
 ```cpp
 type randomize(vector<type> pool)
 {
