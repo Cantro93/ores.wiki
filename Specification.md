@@ -1,0 +1,17 @@
+# Specification
+## Environment
+
+* Windows 10
+* Visual Studio 2022
+* C++ 14
+
+## Supported environment
+
+Unknown. Test this project and leave informations about how it works in other environment
+
+## Requirements
+
+### Standard C++ Libraries
+* vector
+* ctime
+* random
