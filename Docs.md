@@ -1,7 +1,7 @@
 
 # Docs
 ## Loading library and creating required objects
-In order to use ores, you need to load the library, create the ore and then, create one or more smelters - support objects.
+In order to use ores, you need to load the library, create the ore and then, create one or more [smelters](https://github.com/Cantro93/ores/wiki/Reference#smelter) - support objects.
 ```cpp
 //all required libraries will load automatically
 #include "ore.h"
@@ -30,8 +30,8 @@ Ores were created to help with drawing items from defined pool, and this paragra
 ```cpp
 example_smelter(32);
 ```
-This will tell the smelter to draw 32 items when called.
-If you want to tell the smelter that this number must be used temporarily, use this syntax:
+This will tell the [smelter](https://github.com/Cantro93/ores/wiki/Reference#smelter) to draw 32 items when called.
+If you want to tell the [smelter](https://github.com/Cantro93/ores/wiki/Reference#smelter) that this number must be used temporarily, use this syntax:
 ```cpp
 example_smelter(32, true);
 ```
@@ -44,7 +44,7 @@ vector<int> vec;
 example_smelter >> vec;
 ```
 #### 3. Combining operations
-As the call smelter(quantity) returns a reference to the smelter, this can be used to simplify the operation code and make it more readable:
+As the call smelter(quantity) returns a reference to the [smelter](https://github.com/Cantro93/ores/wiki/Reference#smelter), this can be used to simplify the operation code and make it more readable:
 ```cpp
 vector<int> vec;
 ...
