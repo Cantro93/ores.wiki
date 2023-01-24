@@ -7,7 +7,7 @@
 
 ## Supported environment
 
-Unknown. Test this project and leave informations about how it works in other environment
+Unknown. Test this project and leave informations about how it works in other environments
 
 ## Requirements
 
