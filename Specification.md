@@ -5,7 +5,7 @@
 * Visual Studio 2022
 * C++ 14
 
-## Supported environment
+## Supported environments
 
 Unknown. Test this project and leave informations about how it works in other environments
 
