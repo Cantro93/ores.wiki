@@ -15,7 +15,7 @@ void PushToVector(vector<int>& container, int data)
 //create smelter - object which will allow for communication between ore and container, e. g. vector.
 ore<int>::smelter<vector<int>> example_smelter(example_ore, PushToVector);
 ```
-> ** INFORMATION: the function sending items to the container must have syntax like this: **
+> **INFORMATION: the function sending items to the container must have syntax like this:**
 ```cpp
 void name_here(container& cont_name, type el_name)
 {
