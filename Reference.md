@@ -3,7 +3,7 @@
 Object used to call randomizers, with passing specified pool to them.
 
 ## Smelter
-Object used for communication between ore and container
+Object used for communication between ore and container.
 
 ## Randomizer
 It is an object storing randomizing algorithm.
